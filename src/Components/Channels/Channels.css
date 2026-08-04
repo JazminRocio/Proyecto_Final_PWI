@@ -1,0 +1,8 @@
+.sidebar-panel > h3 {
+    font-size: var(--wa-font-size-md);
+    font-weight: var(--wa-font-weight-medium);
+    color: var(--wa-text-secondary);
+    line-height: 1.5;
+    margin: 0;
+    padding: var(--wa-space-md) var(--wa-space-lg);
+}

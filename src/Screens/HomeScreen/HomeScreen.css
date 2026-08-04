@@ -1,0 +1,49 @@
+.home-screen > .app-sidebar {
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.welcome-icon {
+  width: 120px;
+  height: 120px;
+  margin-bottom: var(--wa-space-xl);
+  opacity: 0.3;
+}
+
+.welcome-screen h1 {
+  margin: 0 0 var(--wa-space-md);
+  font-size: var(--wa-font-size-4xl);
+  font-weight: var(--wa-font-weight-medium);
+  color: var(--wa-text-primary);
+}
+
+.welcome-screen p {
+  max-width: 400px;
+  margin: 0 0 var(--wa-space-3xl);
+  font-size: var(--wa-font-size-lg);
+  line-height: var(--wa-line-height-relaxed);
+}
+
+.welcome-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wa-space-sm);
+  padding: var(--wa-space-md) var(--wa-space-2xl);
+  border-radius: var(--wa-radius-md);
+  background-color: var(--wa-green-btn);
+  color: var(--wa-text-inverse);
+  font-size: var(--wa-font-size-lg);
+  font-weight: var(--wa-font-weight-medium);
+  text-decoration: none;
+  transition: background-color var(--wa-transition-fast);
+}
+
+.welcome-btn:hover {
+  background-color: var(--wa-green-btn-hover);
+  text-decoration: none;
+}
+
+.welcome-btn svg {
+  width: 20px;
+  height: 20px;
+}

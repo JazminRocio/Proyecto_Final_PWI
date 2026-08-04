@@ -1,0 +1,57 @@
+.app-sidebar {
+  display: flex;
+  height: 100vh;
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: var(--wa-bg-secondary);
+}
+
+.sidebar-panel {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  flex-shrink: 0;
+  background-color: var(--wa-bg-secondary);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--wa-space-md) var(--wa-space-lg);
+}
+
+.sidebar-header h2 {
+  font-size: var(--wa-font-size-3xl);
+  font-weight: var(--wa-font-weight-medium);
+  color: var(--wa-text-primary);
+}
+
+.sidebar-search {
+  position: relative;
+  padding: var(--wa-space-xs) var(--wa-space-lg);
+}
+
+.sidebar-search svg {
+  position: absolute;
+  left: calc(var(--wa-space-lg) + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  color: var(--wa-text-secondary);
+  pointer-events: none;
+}
+
+.sidebar-search input {
+  width: 100%;
+  padding: var(--wa-space-sm) var(--wa-space-md) var(--wa-space-sm) calc(var(--wa-space-lg) + 44px);
+  border-radius: var(--wa-radius-xl);
+  background-color: var(--wa-bg-tertiary);
+  color: var(--wa-text-primary);
+  font-size: var(--wa-font-size-md);
+}
+
+.sidebar-search input::placeholder {
+  color: var(--wa-text-secondary);
+}

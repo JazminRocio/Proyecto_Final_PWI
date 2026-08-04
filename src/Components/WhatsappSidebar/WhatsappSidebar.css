@@ -1,0 +1,87 @@
+.options-menu {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + var(--wa-space-xs));
+  right: 0;
+  z-index: var(--wa-z-sticky);
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  padding: var(--wa-space-xs);
+  border: 1px solid var(--wa-bg-tertiary);
+  border-radius: var(--wa-radius-md);
+  background-color: var(--wa-bg-secondary);
+  box-shadow: var(--wa-shadow-lg);
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: var(--wa-space-sm);
+  width: 100%;
+  padding: var(--wa-space-sm) var(--wa-space-md);
+  border-radius: var(--wa-radius-sm);
+  color: var(--wa-text-primary);
+  font-size: var(--wa-font-size-base);
+  transition: background-color var(--wa-transition-fast);
+}
+
+.dropdown-item:hover {
+  background-color: var(--wa-bg-tertiary);
+}
+
+.dropdown-item svg {
+  width: 20px;
+  height: 20px;
+  color: var(--wa-text-secondary);
+}
+
+.contacts-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.contact-item {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-item:hover,
+.contact-item:visited {
+  text-decoration: none;
+}
+
+.contact-profile {
+  width: 48px;
+  height: 48px;
+}
+
+.contact-name {
+  margin: 0;
+  font-size: var(--wa-font-size-lg);
+  font-weight: var(--wa-font-weight-medium);
+  color: var(--wa-text-primary);
+}
+
+.contact-last-message {
+  font-size: var(--wa-font-size-md);
+  color: var(--wa-text-secondary);
+}
+
+.contact-time {
+  flex-shrink: 0;
+  font-size: var(--wa-font-size-xs);
+  color: var(--wa-text-secondary);
+  white-space: nowrap;
+}
+
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--wa-space-xs);
+  flex-shrink: 0;
+}

@@ -1,0 +1,17 @@
+.chat-screen > .app-sidebar {
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.chat-screen > .chat-container {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+.chat-empty h2 {
+  margin-bottom: var(--wa-space-md);
+  font-size: var(--wa-font-size-2xl);
+  font-weight: var(--wa-font-weight-medium);
+  color: var(--wa-text-primary);
+}
