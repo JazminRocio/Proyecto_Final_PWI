@@ -5,7 +5,7 @@ Réplica de la interfaz de WhatsApp Web desarrollada en **React** como trabajo p
 ## Despliegue
 
 La aplicación se encuentra desplegada y funcional en **Vercel**:
-
+https://proyecto-final-pwi-kohl.vercel.app
 
 ## Requisitos cumplidos
 
